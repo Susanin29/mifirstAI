@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f3f5;
+    text-aling: chenter
+    padding: 20px;
+
+}
+
+
+texterea{
+    width: 80%;
+    padding:8px;
+    font-size: 14px;
+}
+button {
+padding: 10px 12xp;
+    margin-top: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover{
+background: #45a049
+}
+.result{
+margin-top:20px;
+background: white;
+display: inline-block;
+padding: 15px;
+border-radius:15px;
+box-shadow 0 0 10px #ccc;
+}

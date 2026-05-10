@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+</head>
+    <meta charset="utf-8">
+    <title>мой первый сайт с мозгами - урок 3</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<body>
+    <h1> фильм</h1>
+    <p>Напиши как ты себя чувствуешь, и ии подберёт фильм</p>
+    <form method="post">
+        <textarea name="message" rows="4" cols="50"
+                  placeholder="например: Сегодня у меня хорошее настроение!"
+            required>{{ user_text }}</textarea><br>
+
+        <button type="submit">Анализировать</button>
+    </form>
+{% if recommendation %}
+    <div class="result">
+        <h3>Рекомендация:</h3>
+        <p>{{ recommendation }}</p>
+    </div>
+    {% endif %}
+</body>
+</html>
